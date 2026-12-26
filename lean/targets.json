@@ -9,5 +9,35 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261226-203036-D4C4-TripartitePureEntanglementWithSvetlichnyLocality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a97fa35deeeb52bd3461440d2f2b9393fd9e76184c45d4d96e1cc727832d0e28",
+      "source": {
+        "revision": "463d4778f48b9158ec5442e818fe28cbb9d6a6da",
+        "path": "README.md",
+        "sha256": "b48f2b84fb1c72cc2f443834013e1385a448d77c9275da5fa0289af1aceb3caf",
+        "authors": [
+          "Xiang Li",
+          "Oscar Scholin",
+          "Yukun Zhang"
+        ],
+        "locator": "Section 5, PDF p. 10, tripartite Svetlichny model question",
+        "prior_credit": "Svetlichny introduced the grouped model. Li, Scholin and Yukun Zhang pose the three-party existence question and establish fixed-cut examples with more parties. Yu-Xuan Zhang obtains a related four-party example."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist finite local dimensions and one genuinely tripartite entangled pure state such that the one-copy Born correlation from every finite family of local positive operator-valued measurements admits a Svetlichny model?",
+          "title": "Tripartite pure entanglement with universal Svetlichny locality",
+          "value": "Determines whether a genuinely entangled pure state of three parties can evade every finite local Bell experiment in the unrestricted grouped-response model."
+        },
+        "zh": {
+          "statement": "是否存在有限局域维数及一个真三方纠缠纯态，使得对其一份拷贝施加任意有限族局域正算子值测量所得的 Born 关联，都可由 Svetlichny 模型复现？",
+          "title": "所有局域测量均满足 Svetlichny 局域性的三方纯纠缠态",
+          "value": "判定是否有真三方纠缠纯态能在任意有限局域 Bell 实验中保有允许区块内部任意通信的模型。"
+        }
+      }
+    }
+  }
 }
