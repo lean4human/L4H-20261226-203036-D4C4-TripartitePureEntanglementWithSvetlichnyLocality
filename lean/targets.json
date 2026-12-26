@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "a97fa35deeeb52bd3461440d2f2b9393fd9e76184c45d4d96e1cc727832d0e28",
-      "source": {
-        "revision": "463d4778f48b9158ec5442e818fe28cbb9d6a6da",
-        "path": "README.md",
-        "sha256": "b48f2b84fb1c72cc2f443834013e1385a448d77c9275da5fa0289af1aceb3caf",
-        "authors": [
-          "Xiang Li",
-          "Oscar Scholin",
-          "Yukun Zhang"
-        ],
-        "locator": "Section 5, PDF p. 10, tripartite Svetlichny model question",
-        "prior_credit": "Svetlichny introduced the grouped model. Li, Scholin and Yukun Zhang pose the three-party existence question and establish fixed-cut examples with more parties. Yu-Xuan Zhang obtains a related four-party example."
-      },
       "reading": {
         "en": {
           "statement": "Do there exist finite local dimensions and one genuinely tripartite entangled pure state such that the one-copy Born correlation from every finite family of local positive operator-valued measurements admits a Svetlichny model?",
@@ -37,7 +23,45 @@
           "title": "所有局域测量均满足 Svetlichny 局域性的三方纯纠缠态",
           "value": "判定是否有真三方纠缠纯态能在任意有限局域 Bell 实验中保有允许区块内部任意通信的模型。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "One-dimensional parties fail genuine entanglement. A model may assign zero weight to a cut. The chosen model need not use the same cut or the same weights for other experiments.",
+        "correspondence": {
+          "conclusion": "Do there exist finite local dimensions and one genuinely tripartite entangled pure state such that the one-copy Born correlation from every finite family of local positive operator-valued measurements admits a Svetlichny model?",
+          "correspondence": "The dimensions and unit state precede every experiment. Each finite measurement family can be padded with zero effects. Within each cut stochastic responses are refined to deterministic functions, and the three cuts share total weight one.",
+          "definitions": "Positive local effects are represented as adjoint times matrix and sum to identity at every setting. A grouped response may jointly depend on both settings on its side of a cut.",
+          "hypotheses": "The state is complex and of unit norm, and no singleton factors from its complementary pair. A Svetlichny model may depend on the chosen experiment, may mix the three cuts, and allows arbitrary signaling inside the two-party block of each term. All measurements are local and use a single copy.",
+          "reviewer": "site-review-kJnyMuCfdAgeyyHKKyotLK3XJ1xrsX8Br8GQkUztoSA",
+          "scope": "Section 5, PDF p. 10, tripartite Svetlichny model question",
+          "source_statement": "Do there exist finite local dimensions and one genuinely tripartite entangled pure state such that the one-copy Born correlation from every finite family of local positive operator-valued measurements admits a Svetlichny model?"
+        },
+        "dependencies": "Definitions and theorems in Section 2 bind the meaning of the Discussion question.",
+        "domains": "The state is complex and of unit norm, and no singleton factors from its complementary pair. A Svetlichny model may depend on the chosen experiment, may mix the three cuts, and allows arbitrary signaling inside the two-party block of each term. All measurements are local and use a single copy.",
+        "evidence": {
+          "audit_sha256": "648217547b4447e8bea5b3e47bb95a0fab23bfeb2f2eb2b7c3a8ec35b4f56f6c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "61369a51d0d145c0c47737023b0d79b331403575e13022848ea83ea2cafa75d4"
+        },
+        "nonvacuity": "Already the three-qubit GHZ state meets the state premises. Its known violation excludes it as a universal locality example.",
+        "preparer": "site-publication-463d4778f48b9158ec5442e818fe28cbb9d6a6da",
+        "reviewer": "site-review-kJnyMuCfdAgeyyHKKyotLK3XJ1xrsX8Br8GQkUztoSA",
+        "source_sha256": "b48f2b84fb1c72cc2f443834013e1385a448d77c9275da5fa0289af1aceb3caf",
+        "target_digest": "a97fa35deeeb52bd3461440d2f2b9393fd9e76184c45d4d96e1cc727832d0e28"
+      },
+      "source": {
+        "authors": [
+          "Xiang Li",
+          "Oscar Scholin",
+          "Yukun Zhang"
+        ],
+        "locator": "Section 5, PDF p. 10, tripartite Svetlichny model question",
+        "path": "README.md",
+        "prior_credit": "Svetlichny introduced the grouped model. Li, Scholin and Yukun Zhang pose the three-party existence question and establish fixed-cut examples with more parties. Yu-Xuan Zhang obtains a related four-party example.",
+        "revision": "463d4778f48b9158ec5442e818fe28cbb9d6a6da",
+        "sha256": "b48f2b84fb1c72cc2f443834013e1385a448d77c9275da5fa0289af1aceb3caf"
+      },
+      "state": "ready",
+      "target_digest": "a97fa35deeeb52bd3461440d2f2b9393fd9e76184c45d4d96e1cc727832d0e28"
     }
   }
 }

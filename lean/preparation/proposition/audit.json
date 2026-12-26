@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "某方维数为一会强制乘积分解。不同结果数可用零效应补齐。某一切分的权重可以为零。",
+      "clause": "tripartite-svetlichny",
+      "conclusion": "每个实验的全部设置和结果共享一个模型。三组确定表的非负权重总和为一，允许对不同实验另选模型。",
+      "definitions": "局域正算子以共轭转置乘自身表示，按设置归一。Born 双和逐坐标乘三个局域效应和两端态振幅。",
+      "dependencies": "第三页式一的随机响应按每个输入的概率乘积分解成确定性函数。求和消去其余输入即恢复该输入的边缘。",
+      "hypotheses": "每个单方对其余两方的乘积分解都被排除。双人响应同时读两个设置，因而容许组内信号。",
+      "nonvacuity": "三比特全零与全一等幅叠加满足单位范数和三项非乘积前提。该例只用于检查前提可实现。",
+      "quantifiers": "三个有限维数和一份纯态先选定。任意正的设置数及结果数和相应测量族之后才选择三组响应。",
+      "scope_and_credit": "第十页第三段末句由 Li、Scholin 和 Yukun Zhang 提出。Svetlichny 模型与定理一的无信号区块模型有不同限制。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "61369a51d0d145c0c47737023b0d79b331403575e13022848ea83ea2cafa75d4",
+  "repository": "lean4human/L4H-20261226-203036-D4C4-TripartitePureEntanglementWithSvetlichnyLocality",
+  "reviewer_operation": "site-review-kJnyMuCfdAgeyyHKKyotLK3XJ1xrsX8Br8GQkUztoSA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "逐项核对三方维数、归一态、三种不可分解条件、任意有限局域效应族以及允许每个实验另选切分混合的结论。组内响应为确定性表与允许任意条件分布的定义等价。",
+  "source_digest": "b48f2b84fb1c72cc2f443834013e1385a448d77c9275da5fa0289af1aceb3caf",
+  "target_id": "proposition"
+}
